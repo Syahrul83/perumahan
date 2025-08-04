@@ -48,7 +48,7 @@ services:
         container_name: myproject-redis
 ```
 - Change the Docker network for external mysql only 
-- make docker network 
+- make docker network laravel-net
 
   In `docker-compose.yml`:
 ```yaml
